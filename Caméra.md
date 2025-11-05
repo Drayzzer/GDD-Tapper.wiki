@@ -1,3 +1,3 @@
-# Contrôles
+# Caméra
 
-Le joueur peut se déplacer de haut en bas ou de gauche à droite.
+une caméra statique en 2D
