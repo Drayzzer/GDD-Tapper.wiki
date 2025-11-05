@@ -45,11 +45,3 @@ le joueur a 3 vies et dois enlever tout les clients présent en les servants des
 <img width="143" height="41" alt="Bière" src="https://github.com/user-attachments/assets/a703ef48-054d-459f-9fd2-ab3525eb2379" />
 
 4 robinets sont disposés sur l’écran le joueur devra naviguer entre ses 4 robinets pour servir les clients qui avance sur l’écran, le joueur pourra se téléporter à l'opposé de son emplacement de la ou il est (s’il y est en bas il peut se téléporter en haut )
-
-### But, objectifs
-
-Le but est de servir le plus de chope de bière aux clients jusqu'à qu'il n’y a plus de clients à l'écran et de faire le score le plus élevé possible
-
-L’objectif du joueur est d’aller le plus vite tout en ramassant les chopes vides et les pourboire 
-
-<img width="1114" height="892" alt="score 2" src="https://github.com/user-attachments/assets/0a85e81a-0696-42b7-8b83-c6d50b6aa1fb" />
