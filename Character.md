@@ -1,6 +1,6 @@
-Le barman est conçu pour être immédiatement identifiable : moustache, tablier et tenue de serveur classique, renforçant le thème humoristique et convivial du bar.
+Le barman est conçu pour être immédiatement identifiable la moustache, le tablier et la tenue de serveur classique, qui renforce le thème humoristique et festif du bar.
 
-Sur le plan du gameplay, le personnage est défini par sa vitesse de déplacement et sa réactivité. Il ne dispose pas de sauts ni d’attaques : toutes ses actions reposent sur la gestion des verres et la coordination.
+Sur le plan du gameplay, le personnage est défini par sa vitesse de déplacement et sa réactivité. Il ne dispose pas de sauts ni d’attaques, toutes ses actions reposent sur la gestion des verres et la coordination.
 
 L’animation du personnage, qui en apparence est simple, met en avant la dynamique et l’humour visuel qui est classique des jeux d’arcade des années 1980, renforçant le rythme effréné du gameplay.
 
