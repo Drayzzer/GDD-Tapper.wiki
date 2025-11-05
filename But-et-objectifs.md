@@ -12,6 +12,15 @@ Aller le plus vite tout en ramassant les chopes vides et les pourboire
 
 Arrive quand le joueur enlève tous les clients de l’écran.
 
+<img width="96" height="169" alt="Victory Pose" src="https://github.com/user-attachments/assets/c2094161-aa34-4bda-9afd-592a4d044e15" />
+
+<img width="102" height="206" alt="victory pose 2" src="https://github.com/user-attachments/assets/31bc911d-98e2-4e86-b99e-48b9d1402e00" />
+
+
 ### Condition de défaite 
 
 Arrive quand le joueur fait tomber une chope de bière il a 3 vies dès qu’il perd ses 3 vies ses GameOver ou si un client arrive jusqu’au barman
+
+<img width="620" height="228" alt="defeat" src="https://github.com/user-attachments/assets/aadb3236-dc4a-45d9-b431-882eb2c24ebd" />
+
+
