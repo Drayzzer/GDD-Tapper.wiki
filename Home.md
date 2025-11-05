@@ -56,20 +56,6 @@ Condition de victoire arrive quand le joueur enlève tous les clients de l’éc
 
 Condition de défaite arrive quand le joueur fait tomber une chope de bière il a 3 vies dès qu’il perd ses 3 vies ses GameOver ou si un client arrive jusqu’au barman
 
-## Contrôles
-
-Le joueur peut se déplacer de haut en bas ou de gauche à droite.
-
-## Caméra
-
-une caméra statique en 2D
-
-## Personnages
-
-un barman avec une belle moustache avec des airs de mario 
-
-<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/86fd05ca-24ff-4b60-aff6-27ea2972f4e4" />
-
 ## Level Design
 
 ### Environnements
