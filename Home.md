@@ -56,12 +56,6 @@ Condition de victoire arrive quand le joueur enlève tous les clients de l’éc
 
 Condition de défaite arrive quand le joueur fait tomber une chope de bière il a 3 vies dès qu’il perd ses 3 vies ses GameOver ou si un client arrive jusqu’au barman
 
-## Directions créatives
-
-### Références
-
-Tapper se veux très coloré avec des couleurs très saturé et un thème de bar festif et chaleureux
-
 ## Contrôles
 
 Le joueur peut se déplacer de haut en bas ou de gauche à droite.
