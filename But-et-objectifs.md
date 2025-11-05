@@ -23,4 +23,7 @@ Arrive quand le joueur fait tomber une chope de bière il a 3 vies dès qu’il 
 
 <img width="620" height="228" alt="defeat" src="https://github.com/user-attachments/assets/aadb3236-dc4a-45d9-b431-882eb2c24ebd" />
 
+<img width="620" height="228" alt="defeat 2" src="https://github.com/user-attachments/assets/9aae7277-b71e-4fe9-96c7-ac305caafa4c" />
+
+
 
