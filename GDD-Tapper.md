@@ -8,8 +8,7 @@ qui peut se jouer à 2. vous incarné un barman chargé de
 servir des clients toujours assoiffés. Reconnu pour son gameplay
 unique et son ambiance de bar
 
-![alt](url)
-***
+<img width="189" height="267" alt="image" src="https://github.com/user-attachments/assets/be8d16fd-ddb2-460c-bb10-faf5b9dc6b35" />
 
 ## Intentions
 
