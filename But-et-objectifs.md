@@ -2,7 +2,7 @@
 
 servir le plus de chope de bière aux clients jusqu'à qu'il n’y a plus de clients à l'écran et de faire le score le plus élevé possible
 
-L’objectif du joueur 
+## objectif du joueur 
 
 Aller le plus vite tout en ramassant les chopes vides et les pourboire 
 
