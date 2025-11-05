@@ -31,11 +31,18 @@ Tapper est un jeu au rythme effréné qui exige des réflexes rapides et une ré
 
 le joueur a 3 vies et dois enlever tout les clients présent en les servants des bières ce qui aura pour effet de les repousser s’il n’y arrive pas comme par exemple en servant un client qui boit déjà sa bière tombera et se cassera ou si un client arrive au bout du comptoir  le joueur perdra une vie. 
 
+<img width="143" height="41" alt="Bière" src="https://github.com/user-attachments/assets/a703ef48-054d-459f-9fd2-ab3525eb2379" />
+
 4 robinets sont disposés sur l’écran le joueur devra naviguer entre ses 4 robinets pour servir les clients qui avance sur l’écran, le joueur pourra se téléporter à l'opposé de son emplacement de la ou il est (s’il y est en bas il peut se téléporter en haut )
 
 ## But, objectifs
 
-Le but est de servir le plus de chope de bière aux clients jusqu'à qu'il n’y a plus de clients à l'écran
+Le but est de servir le plus de chope de bière aux clients jusqu'à qu'il n’y a plus de clients à l'écran et de faire le score le plus élevé possible
+
+<img width="73" height="47" alt="Score" src="https://github.com/user-attachments/assets/74fed0c0-2d41-4d3d-ab08-478b0786c240" />
+
+<img width="1114" height="892" alt="score 2" src="https://github.com/user-attachments/assets/0a85e81a-0696-42b7-8b83-c6d50b6aa1fb" />
+
 
 L’objectif du joueur est d’aller le plus vite tout en ramassant les chopes vides et les pourboire 
 
@@ -63,11 +70,15 @@ une caméra statique en 2D
 
 un barman avec une belle moustache avec des airs de mario 
 
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/86fd05ca-24ff-4b60-aff6-27ea2972f4e4" />
+
 # Level Design
 
 ## Environnements
 
 Il y a 4 levels :  un saloon de cow-boys, un bar sportif, un bar punk rock et un
 bar spatial.
+
+<img width="528" height="498" alt="four lvl" src="https://github.com/user-attachments/assets/21982771-e249-4780-a9cf-5c03d07d7ab1" />
 
 ## Eléments
