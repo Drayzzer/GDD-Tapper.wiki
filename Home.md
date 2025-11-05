@@ -55,12 +55,3 @@ L’objectif du joueur est d’aller le plus vite tout en ramassant les chopes v
 Condition de victoire arrive quand le joueur enlève tous les clients de l’écran.
 
 Condition de défaite arrive quand le joueur fait tomber une chope de bière il a 3 vies dès qu’il perd ses 3 vies ses GameOver ou si un client arrive jusqu’au barman
-
-## Level Design
-
-### Environnements
-
-Il y a 4 levels :  un saloon de cow-boys, un bar sportif, un bar punk rock et un
-bar spatial.
-
-<img width="528" height="498" alt="four lvl" src="https://github.com/user-attachments/assets/21982771-e249-4780-a9cf-5c03d07d7ab1" />
