@@ -1,6 +1,6 @@
-# Game Concept
+### Game Concept
 
-○ ## Présentation
+○ # Présentation
 
 Tapper est un advergame sorti en 1983 par Midway, le jeu est un action, time
 management
