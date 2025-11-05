@@ -1,4 +1,4 @@
-Le système de jeu de Tapper repose sur un ensemble de mécaniques d’arcade simples mais exigeantes, centrées sur la gestion simultanée de plusieurs actions dans un espace de jeu fixe. il est entièrement basé sur le timing, la coordination et la rapidité d’exécution.
+Le système de Tapper qui est centrées sur la gestion simultanée de plusieurs actions dans un espace de jeu fixe. il est entièrement basé sur le timing, la coordination et la rapidité d’exécution.
 
 
 le joueur a 3 vies 
