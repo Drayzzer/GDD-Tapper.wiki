@@ -1,10 +1,9 @@
-GDD Tapper
-***
+# GDD Tapper
 
 
-_Game Concept_
+## Game Concept
 
-○ **Présentation**
+○ ### Présentation
 
 Tapper est un advergame sorti en 1983 par Midway, le jeu est un action, time
 management
@@ -12,11 +11,11 @@ qui peut se jouer à 2. vous incarné un barman chargé de
 servir des clients toujours assoiffés. Reconnu pour son gameplay
 unique et son ambiance de bar
 
-○ **Intentions**
+○ ### Intentions
 
 tapper recréer cette ambiance de bar
 
-○ **Univers, Lore, Scénario**
+○ ### Univers, Lore, Scénario
 
 l’univers se repose sur l’ambiance d’un bar réputé ou beaucoup de client afflue
 
