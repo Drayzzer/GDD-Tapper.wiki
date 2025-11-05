@@ -1,6 +1,4 @@
-# Level Design
-
-## Environnements
+# Environnements
 
 Il y a 4 levels :  un saloon de cow-boys, un bar sportif, un bar punk rock et un
 bar spatial.
