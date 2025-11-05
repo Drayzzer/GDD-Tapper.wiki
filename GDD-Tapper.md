@@ -10,10 +10,9 @@ unique et son ambiance de bar
 
 <img width="186" height="272" alt="image" src="https://github.com/user-attachments/assets/75c59f00-4051-4688-8c03-a0eec8bf6884" />
 
-
 ## Intentions
 
-tapper recréer cette ambiance de bar
+tapper recréer une ambiance de bar
 
 ## Univers, Lore, Scénario
 
@@ -77,5 +76,3 @@ Il y a 4 levels :  un saloon de cow-boys, un bar sportif, un bar punk rock et un
 bar spatial.
 
 <img width="528" height="498" alt="four lvl" src="https://github.com/user-attachments/assets/21982771-e249-4780-a9cf-5c03d07d7ab1" />
-
-## Eléments
