@@ -21,7 +21,3 @@ Reconnu pour son gameplay unique et son ambiance de bar
 * Support : Apple II, Atari 8-bit, Atari 5200, Atari 2600, ColecoVision, Commodore 64, MSX, ZX Spectrum, IBM PC et Amstrad CPC
 
 * Nombre de Joueurs : 1-2
-
-### Intentions
-
-tapper recréer une ambiance de bar
