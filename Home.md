@@ -53,9 +53,3 @@ Le but est de servir le plus de chope de bière aux clients jusqu'à qu'il n’y
 L’objectif du joueur est d’aller le plus vite tout en ramassant les chopes vides et les pourboire 
 
 <img width="1114" height="892" alt="score 2" src="https://github.com/user-attachments/assets/0a85e81a-0696-42b7-8b83-c6d50b6aa1fb" />
-
-### Conditions de victoire / défaite
-
-Condition de victoire arrive quand le joueur enlève tous les clients de l’écran.
-
-Condition de défaite arrive quand le joueur fait tomber une chope de bière il a 3 vies dès qu’il perd ses 3 vies ses GameOver ou si un client arrive jusqu’au barman
