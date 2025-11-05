@@ -13,9 +13,13 @@ unique et son ambiance de bar
 <img width="186" height="272" alt="image" src="https://github.com/user-attachments/assets/3b72ca64-7d56-4d8a-8bff-2aa91b970e91" />
 
 Développer : Marvin Glass And Associates
+
 Editeur : Bally Midway
+
 Année de sortie : 1983
+
 Support : Apple II, Atari 8-bit, Atari 5200, Atari 2600, ColecoVision, Commodore 64, MSX, ZX Spectrum, IBM PC et Amstrad CPC
+
 Nombre de Joueurs : 1-2
 
 ### Intentions
