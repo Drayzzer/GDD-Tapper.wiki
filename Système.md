@@ -1,3 +1,6 @@
+Le système de jeu de Tapper repose sur un ensemble de mécaniques d’arcade simples mais exigeantes, centrées sur la gestion simultanée de plusieurs actions dans un espace de jeu fixe. il est entièrement basé sur le timing, la coordination et la rapidité d’exécution.
+
+
 le joueur a 3 vies 
 
 <img width="143" height="41" alt="Bière" src="https://github.com/user-attachments/assets/a703ef48-054d-459f-9fd2-ab3525eb2379" />
