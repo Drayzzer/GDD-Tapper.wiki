@@ -29,5 +29,8 @@
 1. [Level Design](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design)
 
    1. [Salon de cowboys](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#un-saloon-de-cow-boys)
-      1. [clients level 1](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#les-clients-du-niveau-1)
    1. [Buvette sportif](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#une-buvette-sportif)
+   1. [Bar punk-rock](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#un-bar-punk-rock)
+   1. [Bar spatial](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#les-clients-du-niveau-3)
+
+   1. [Mini-Jeu](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#mini-jeu)
