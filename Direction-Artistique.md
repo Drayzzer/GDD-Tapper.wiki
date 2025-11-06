@@ -13,3 +13,15 @@ Le style graphique choisi une esthétique cartoon, avec des personnages expressi
 L’univers de Tapper joue aussi sur une ambiance sonore reconnaissable, avec des musiques entraînantes et des effets sonores comiques
 
 <img width="400" height="400" alt="menu princ" src="https://github.com/user-attachments/assets/6693f3e4-fb3a-436b-a03f-c2c00f7d1067" />
+
+## Borne d'arcade 
+
+Semblable à un bar, avec repose-pieds en laiton et porte-gobelets. Ce design visait à recréer l'ambiance d'un véritable bar et à immerger les joueurs dans le rôle d'un barman. Sponsorisé initialement par Anheuser-Busch, la version originale proposait de la bière Budweiser.
+
+<img width="400" height="500" alt="Borne arcade 3" src="https://github.com/user-attachments/assets/3b802a45-2e9a-46b8-8050-b957d59371c8" />
+
+les instructions sont inscrit en bas de l'écran 
+
+<img width="700" height="500" alt="Borne arcade 2 jpg" src="https://github.com/user-attachments/assets/c6689f53-49ad-4980-9dce-993d1cb19b23" />
+
+
