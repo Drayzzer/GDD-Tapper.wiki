@@ -10,6 +10,6 @@
 
 [But et Objectifs](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs)
 
-[2.3C](https://github.com/Drayzzer/GDD-Tapper/wiki/3C)
+[3C](https://github.com/Drayzzer/GDD-Tapper/wiki/3C)
 
 [Level Design](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design)
