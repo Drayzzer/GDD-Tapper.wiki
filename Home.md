@@ -1,7 +1,6 @@
 # Présentation
 
-Tapper est un advergame sorti en 1983 par Bally Midway, c'est un action, time management qui peut se jouer seul comme a 2 en alternance. vous incarné un barman
-chargé de servir des clients toujours assoiffés. Reconnu pour son gameplay unique et son ambiance de bar
+Tapper est un advergame sorti en 1983 par Bally Midway, c'est un action, time management qui peut se jouer seul comme a 2 en alternance. Vous incarné un barman chargé de servir des clients toujours assoiffés. Reconnu pour son gameplay unique et son ambiance de bar
 
 
 > <img width="168" height="272" alt="image" src="https://github.com/user-attachments/assets/3b72ca64-7d56-4d8a-8bff-2aa91b970e91" />
