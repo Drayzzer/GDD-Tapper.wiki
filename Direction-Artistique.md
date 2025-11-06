@@ -6,9 +6,9 @@ Tapper se veux très coloré avec des couleurs très saturé et un thème chaleu
 
 ## Univers, Lore et scénario
 
-Tapper plonge le joueur dans un univers humoristique et caricatural inspiré des bars et saloons américains. L’ambiance se veut légère, dynamique et festive, similaire a l'ambiance des jeux d’arcade des années 1980.
+Tapper plonge le joueur dans un univers _**humoristique**_ et _**caricatural**_ inspiré des bars et saloons américains. L’ambiance se veut _**légère**_ , _**dynamique**_ et _**festive**_ , similaire a l'ambiance des jeux d’arcade des années 1980.
 
-Le style graphique choisi une esthétique cartoon, avec des personnages expressifs et des proportions exagérées, contribuant à l’humour visuel du jeu.
+Le style graphique choisi une esthétique _**cartoon**_ , avec des personnages expressifs et des proportions exagérées, contribuant à l’humour visuel du jeu.
 
 L’univers de Tapper joue aussi sur une ambiance sonore reconnaissable, avec des musiques entraînantes et des effets sonores comiques
 
