@@ -1,11 +1,11 @@
 # Environnements
-Tapper se compose de 4 levels et chaque levels est composé de 4 type de clients avec différents variants ( changement de couleur de vêtement au changement de couleur de peau)
+Tapper se compose de 4 levels et chaque levels est composé de 4 type de clients avec différents variants ( changement de couleur de vêtement au changement de couleur de peau) 
 
 ## Un saloon de cow-boys
 
 <img width="300" height="300" alt="lvl 1" src="https://github.com/user-attachments/assets/b7e8de22-4db5-422a-956f-f0308a462261" />
 
-Qui peut avoir une version différente 
+A la fin de la 1ère boucle de jeu le niveau 1 change pour prendre la disposition des niveaux 3 et 4
 
 <img width="300" height="300" alt="lvl 1 2" src="https://github.com/user-attachments/assets/499a53de-bbcd-4a08-aca8-ba94e95d7d2c" />
 
