@@ -27,3 +27,5 @@
    1. [Controle](https://github.com/Drayzzer/GDD-Tapper/wiki/3C#contr%C3%B4le)
 
 1. [Level Design](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design)
+
+   1. [Salon de cowboys](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#un-saloon-de-cow-boys)
