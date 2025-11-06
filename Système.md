@@ -3,12 +3,18 @@ Le système de Tapper qui est centrées sur la gestion simultanée de plusieurs 
 
 le joueur a 3 vies 
 
-<img width="143" height="41" alt="Bière" src="https://github.com/user-attachments/assets/a703ef48-054d-459f-9fd2-ab3525eb2379" />
+<img width="135" height="45" alt="vies" src="https://github.com/user-attachments/assets/2bba9dfb-9881-4998-8caf-8c68279b83fe" />
 
 il doit enlever tout les clients présent en les servants des bières ce qui aura pour effet de les repousser 
 
 <img width="143" height="100" alt="fill pnj" src="https://github.com/user-attachments/assets/c2bf37ce-1f4d-413a-9c56-0b40fac644a7" />
 
-s’il n’y arrive pas comme par exemple en servant un client qui boit déjà sa bière tombera et se cassera ou si un client arrive au bout du comptoir  le joueur perdra une vie. 
+Les joueurs incarnent un barman qui doit servir des boissons à un nombre croissant de clients dans quatre comptoir différents en remplissant une chope à l'un des quatre robinets. 
 
-4 robinets sont disposés sur l’écran le joueur devra naviguer entre ses 4 robinets pour servir les clients qui avance sur l’écran, le joueur pourra se téléporter à l'opposé de son emplacement de la ou il est (s’il y est en bas il peut se téléporter en haut )
+4 robinets sont disposés sur l’écran le joueur devra naviguer entre ses 4 robinets pour servir les clients qui avance sur l’écran, le joueur pourra se téléporter à l'opposé de son emplacement de la ou il est (s’il y est en bas il peut se téléporter en haut ).
+
+Une fois la chope pleine, le joueur relâche le robinet, ce qui la fait glisser automatiquement vers le client qui avance. Les clients avance assez lentement et contrairement au joueur ou il se téléporte entre chaque tireuse et des que les clients attrapent les chopes, à condition de ne pas être en train de boire une bière ou d'être distraits. 
+Si une chope n'est pas attrapée, elle tombe du comptoir à l'autre bout, et le joueur perd une vie.
+Si un client attrape la chope, il est repoussé vers l'autre bout de l'écran. 
+
+Le but est de faire sortir le client de l'écran, sinon continuera d'avancer. Lorsqu'un client a fini sa boisson, il fait glisser sa chope vide vers le joueur, qui reprend alors sa marche. Le joueur doit ramasser les chopes vides avant qu'elles n'atteignent le bout du comptoir et ne tombent au sol, car chaque chope qui tombe coûte une vie.
