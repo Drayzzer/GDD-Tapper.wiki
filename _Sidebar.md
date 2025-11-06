@@ -24,6 +24,6 @@
 
    1. [caméra](https://github.com/Drayzzer/GDD-Tapper/wiki/3C#cam%C3%A9ra)
    1. [character](https://github.com/Drayzzer/GDD-Tapper/wiki/3C#character)
-   1. 
+   1. [Controle](https://github.com/Drayzzer/GDD-Tapper/wiki/3C#contr%C3%B4le)
 
 1. [Level Design](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design)
