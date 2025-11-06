@@ -16,6 +16,7 @@
 1. [But et Objectifs](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs)
 
    1. [Le but](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs#le-but)
+   1. [Objectif du Joueur](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs#objectif-du-joueur)
 
 1. [3C](https://github.com/Drayzzer/GDD-Tapper/wiki/3C)
 
