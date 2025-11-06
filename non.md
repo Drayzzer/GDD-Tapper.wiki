@@ -1,1 +1,0 @@
-[3C](https://github.com/Drayzzer/GDD-Tapper/wiki/3C)
