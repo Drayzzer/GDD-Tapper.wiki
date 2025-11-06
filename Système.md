@@ -1,6 +1,6 @@
 Le système de Tapper qui est centrées sur la gestion simultanée de plusieurs actions dans un espace de jeu fixe. il est entièrement basé sur le timing, la coordination et la rapidité d’exécution.
 
-### le joueur a 3 vies 
+### vies 
 
 <img width="135" height="45" alt="vies" src="https://github.com/user-attachments/assets/2bba9dfb-9881-4998-8caf-8c68279b83fe" />
 
