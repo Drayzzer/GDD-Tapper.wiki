@@ -20,7 +20,7 @@ Semblable à un bar, avec repose-pieds en laiton et porte-gobelets. Ce design vi
 
 <img width="400" height="500" alt="Borne arcade 3" src="https://github.com/user-attachments/assets/3b802a45-2e9a-46b8-8050-b957d59371c8" />
 
-les instructions sont inscrit en bas de l'écran 
+Les instructions sont inscrit en bas de l'écran 
 
 <img width="700" height="500" alt="Borne arcade 2 jpg" src="https://github.com/user-attachments/assets/c6689f53-49ad-4980-9dce-993d1cb19b23" />
 
