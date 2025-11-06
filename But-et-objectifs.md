@@ -27,4 +27,10 @@ Ou si un client arrive jusqu’au barman
 
 <img width="620" height="228" alt="defeat 3" src="https://github.com/user-attachments/assets/de8757d4-0a7a-4c0c-b2aa-7737868bb5f2" />
 
+### Similaire pour le minijeu qui transit entre chaque niveau 
 
+si le joueur réussit, il gagne 3000 point dans le score sinon il ne gagne aucun point
+
+<img width="260" height="240" alt="Minigame win" src="https://github.com/user-attachments/assets/0b95892d-e314-4497-ac50-f91066896e2b" />
+
+<img width="260" height="240" alt="Minigame Loose" src="https://github.com/user-attachments/assets/adc8828b-c16e-46d0-914b-83ecd3149d76" />
