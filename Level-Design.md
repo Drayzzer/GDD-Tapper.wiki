@@ -1,6 +1,57 @@
 # Environnements
+Tapper se compose de 4 levels et chaque levels est composé de 4 type de clients avec différents variants ( changement de couleur de vêtement au changement de couleur de peau)
 
-Il y a 4 levels :  un saloon de cow-boys, un bar sportif, un bar punk rock et un
-bar spatial.
+## Un saloon de cow-boys
 
-<img width="1000" height="1000" alt="four lvl" src="https://github.com/user-attachments/assets/21982771-e249-4780-a9cf-5c03d07d7ab1" />
+<img width="300" height="300" alt="lvl 1" src="https://github.com/user-attachments/assets/b7e8de22-4db5-422a-956f-f0308a462261" />
+
+Qui peut avoir une version différente 
+
+<img width="300" height="300" alt="lvl 1 2" src="https://github.com/user-attachments/assets/499a53de-bbcd-4a08-aca8-ba94e95d7d2c" />
+
+### Les clients du niveau 1
+
+<img width="90" height="90" alt="client 6 lvl 1" src="https://github.com/user-attachments/assets/bd2f33b8-4c81-40c2-99a9-a6316177a370" />
+<img width="90" height="90" alt="client 7 lvl 1" src="https://github.com/user-attachments/assets/d62d7719-27dd-40a3-b2c1-fbbbc83d5000" />
+<img width="120" height="90" alt="client lvl 1" src="https://github.com/user-attachments/assets/c383d6ef-7137-41da-88ef-3199cb463645" />
+<img width="120" height="90" alt="client 2 lvl 1" src="https://github.com/user-attachments/assets/5360fc3e-de82-492c-a5f0-c901d7131c20" />
+
+## Un bar sportif
+
+<img width="300" height="300" alt="lvl 2 bis" src="https://github.com/user-attachments/assets/8b1e33bd-4d71-489a-997a-6f819f6e1365" />
+
+### Les clients du niveau 2
+
+<img width="95" height="90" alt="client 11 lvl 2" src="https://github.com/user-attachments/assets/1b3fc3e5-7638-4b9b-bbd6-daacc813a508" />
+<img width="97" height="90" alt="client 8 lvl 2" src="https://github.com/user-attachments/assets/68578223-c8e3-4590-b805-b985ffc1e47d" />
+<img width="104" height="90" alt="client 9 lvl 2" src="https://github.com/user-attachments/assets/6e2fcbfe-6edb-4919-b9ad-159bf6e3ef47" />
+<img width="90" height="90" alt="client 10 lvl 2" src="https://github.com/user-attachments/assets/a1b9f38e-6997-4bcb-978f-b837f9aa479d" />
+
+## Un bar punk rock
+
+<img width="300" height="300" alt="lvl 3" src="https://github.com/user-attachments/assets/73578c1b-3e8a-41dc-a8a5-c04d1fc2ad78" />
+
+### Les clients du niveau 3
+
+<img width="106" height="90" alt="client 19 lvl 3" src="https://github.com/user-attachments/assets/3f6512ca-66f2-4cde-9b80-4a2b8e642f8d" />
+<img width="85" height="90" alt="client 13 lvl 3" src="https://github.com/user-attachments/assets/5f6ca93a-69f7-4f05-b7f3-dc1740067ecb" />
+<img width="97" height="90" alt="client 14 lvl 3" src="https://github.com/user-attachments/assets/bd8c842d-bce5-44af-88c5-e54a6920be32" />
+<img width="95" height="90" alt="client 15 lvl 3" src="https://github.com/user-attachments/assets/16ff4b95-eb5f-47c0-848e-e58884aefdb6" />
+
+## Bar spatial
+
+<img width="300" height="300" alt="lvl 4" src="https://github.com/user-attachments/assets/76e7132d-0794-49a1-8565-3aeb07a1aefe" />
+
+### Les clients du niveau 4
+
+<img width="90" height="90" alt="client 18 lvl 4 " src="https://github.com/user-attachments/assets/5e297ffb-9d40-407d-9fcc-8e5c53d795ee" />
+<img width="90" height="90" alt="client 5 lvl 1" src="https://github.com/user-attachments/assets/703d6fa8-c76e-4004-8dc9-808f9267a36f" />
+<img width="90" height="90" alt="client 16 lvl 4" src="https://github.com/user-attachments/assets/94ff9908-2ccc-4db0-98fe-1e1269a9336f" />
+<img width="90" height="90" alt="client 17 lvl 4" src="https://github.com/user-attachments/assets/55aedd8c-0267-4370-84e6-a81bfa0e8139" />
+
+## Un minijeu entre chaque niveau
+<img width="300" height="300" alt="minigame 1" src="https://github.com/user-attachments/assets/d5be38e4-95d8-428d-8fba-13c4fbbfbcee" />
+
+### Le pnj du minijeu
+
+<img width="112" height="91" alt="client minigame" src="https://github.com/user-attachments/assets/a75d4f6d-91c8-46ad-aed5-897d169a38db" />
