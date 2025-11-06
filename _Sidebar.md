@@ -11,6 +11,7 @@
 1. [Système](https://github.com/Drayzzer/GDD-Tapper/wiki/Syst%C3%A8me)
 
    1. [vies](https://github.com/Drayzzer/GDD-Tapper/wiki/Syst%C3%A8me#le-joueur-a-3-vies)
+   1. [mécanique](https://github.com/Drayzzer/GDD-Tapper/wiki/Syst%C3%A8me#m%C3%A9canique) 
 1. [But et Objectifs](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs)
 
 1. [3C](https://github.com/Drayzzer/GDD-Tapper/wiki/3C)
