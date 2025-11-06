@@ -4,7 +4,7 @@
 
 1. [Direction Artistique](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique)
 
-1.    [référence](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique#r%C3%A9f%C3%A9rences)
+   1. [référence](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique#r%C3%A9f%C3%A9rences)
 
 1. [Système](https://github.com/Drayzzer/GDD-Tapper/wiki/Syst%C3%A8me)
 
