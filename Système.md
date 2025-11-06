@@ -29,6 +29,8 @@ Tapper est un jeu au rythme effréné qui exige des réflexes rapides et une ré
 
 Le gameplay repose sur une boucle courte et addictive : anticiper, servir, récupérer les verres et recommencer. Cette répétition volontaire, combinée à une montée progressive de la difficulté, entretient un sentiment de flow et de maîtrise qui pousse le joueur à recommencer encore et encore.
 
+tout les actions possible se repose sur des déplacement horizontal et vertical et tirer en vertical
+
 
 
 <img width="1058" height="225" alt="run item" src="https://github.com/user-attachments/assets/5728d0d2-1cd4-4c0f-a23a-cbae2fa4768e" />
