@@ -4,7 +4,7 @@ Tapper se veux très coloré avec des couleurs très saturé et un thème chaleu
 
 
 
-<img width="400" height="400" alt="minigame 1" src="https://github.com/user-attachments/assets/489f76ae-b1ad-40b7-a7e8-66bddbb9465b" />
+<img width="300" height="300" alt="minigame 1" src="https://github.com/user-attachments/assets/489f76ae-b1ad-40b7-a7e8-66bddbb9465b" />
 
 # Univers, Lore et scénario
 
