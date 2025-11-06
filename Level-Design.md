@@ -16,7 +16,7 @@ Qui peut avoir une version différente
 <img width="120" height="90" alt="client lvl 1" src="https://github.com/user-attachments/assets/c383d6ef-7137-41da-88ef-3199cb463645" />
 <img width="120" height="90" alt="client 2 lvl 1" src="https://github.com/user-attachments/assets/5360fc3e-de82-492c-a5f0-c901d7131c20" />
 
-## Un bar sportif
+## Une buvette sportif
 
 <img width="300" height="300" alt="lvl 2 bis" src="https://github.com/user-attachments/assets/8b1e33bd-4d71-489a-997a-6f819f6e1365" />
 
