@@ -29,7 +29,7 @@ Ou si un client arrive jusqu’au barman
 
 ### Similaire pour le minijeu qui transit entre chaque niveau 
 
-si le joueur réussit, il gagne 3000 point dans le score sinon il ne gagne aucun point
+si le joueur réussit le [minijeu](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#un-minijeu-entre-chaque-niveau), il gagne 3000 point dans le score sinon il ne gagne aucun point
 
 <img width="260" height="240" alt="Minigame win" src="https://github.com/user-attachments/assets/0b95892d-e314-4497-ac50-f91066896e2b" />
 
