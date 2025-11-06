@@ -1,1 +1,1 @@
-## [GDD Tapper](https://github.com/Drayzzer/GDD-Tapper/wiki)per
+## [GDD Tapper](https://github.com/Drayzzer/GDD-Tapper/wiki)
