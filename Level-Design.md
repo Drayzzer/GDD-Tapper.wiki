@@ -50,7 +50,7 @@ Qui peut avoir une version différente
 <img width="90" height="90" alt="client 17 lvl 4" src="https://github.com/user-attachments/assets/55aedd8c-0267-4370-84e6-a81bfa0e8139" />
 
 ## Un minijeu entre chaque niveau
-Il y a 6 canette de bière sur la table et le but du [Minijeu](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs#similaire-pour-le-minijeu-qui-transit-entre-chaque-niveau)consiste a deviner quelle canette n'a pas était secoué par le PNJ 
+Il y a 6 canette de bière sur la table et le but du [Minijeu](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs#similaire-pour-le-minijeu-qui-transit-entre-chaque-niveau) consiste a deviner quelle canette n'a pas était secoué par le PNJ 
 <img width="300" height="300" alt="minigame 1" src="https://github.com/user-attachments/assets/d5be38e4-95d8-428d-8fba-13c4fbbfbcee" />
 
 ### Le pnj du minijeu
