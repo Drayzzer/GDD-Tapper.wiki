@@ -5,7 +5,9 @@ le joueur a 3 vies
 
 <img width="135" height="45" alt="vies" src="https://github.com/user-attachments/assets/2bba9dfb-9881-4998-8caf-8c68279b83fe" />
 
-Les joueurs incarnent un barman qui doit servir des boissons à un nombre croissant de clients dans quatre comptoir différents en remplissant une chope à l'un des quatre robinets. 
+Les joueurs incarnent un barman qui doit servir des boissons à un nombre croissant de clients dans quatres [comptoir](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#environnements) différents en remplissant une chope à l'un des quatre robinets. 
+
+
 
 4 robinets sont disposés sur l’écran le joueur devra naviguer entre ses 4 robinets pour servir les clients qui avance sur l’écran, le joueur pourra se téléporter à l'opposé de son emplacement de la ou il est (s’il y est en bas il peut se téléporter en haut ).
 
