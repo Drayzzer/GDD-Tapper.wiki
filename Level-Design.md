@@ -49,10 +49,20 @@ Qui peut avoir une version différente
 <img width="90" height="90" alt="client 16 lvl 4" src="https://github.com/user-attachments/assets/94ff9908-2ccc-4db0-98fe-1e1269a9336f" />
 <img width="90" height="90" alt="client 17 lvl 4" src="https://github.com/user-attachments/assets/55aedd8c-0267-4370-84e6-a81bfa0e8139" />
 
-## Un minijeu entre chaque niveau
-Il y a 6 canette de bière sur la table et le but du [Minijeu](https://github.com/Drayzzer/GDD-Tapper/wiki/But-et-objectifs#similaire-pour-le-minijeu-qui-transit-entre-chaque-niveau) consiste a deviner quelle canette n'a pas était secoué par le PNJ 
-<img width="300" height="300" alt="minigame 1" src="https://github.com/user-attachments/assets/d5be38e4-95d8-428d-8fba-13c4fbbfbcee" />
+## Mini-jeu
 
-### Le pnj du minijeu
+Il y a 6 canette de bière sur la table, le pnj secoue 5 des 6 canettes puis mélanges toutes les canettes et le but du Mini-jeu consiste a deviner quelle canette n'a pas était secoué par le PNJ 
+
+<img width="250" height="250" alt="minigame 1" src="https://github.com/user-attachments/assets/d5be38e4-95d8-428d-8fba-13c4fbbfbcee" />
+
+### Le PNJ du Mini-jeu
 
 <img width="112" height="91" alt="client minigame" src="https://github.com/user-attachments/assets/a75d4f6d-91c8-46ad-aed5-897d169a38db" />
+
+
+Si le joueur réussit le mini-jeu, il gagne 3000 point dans le score sinon il ne gagne aucun point
+
+
+<img width="260" height="240" alt="Minigame win" src="https://github.com/user-attachments/assets/0b95892d-e314-4497-ac50-f91066896e2b" />
+
+<img width="260" height="240" alt="Minigame Loose" src="https://github.com/user-attachments/assets/adc8828b-c16e-46d0-914b-83ecd3149d76" />
