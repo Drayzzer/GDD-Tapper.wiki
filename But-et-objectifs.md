@@ -19,13 +19,11 @@ Arrive quand le joueur enlève tous les clients de l’écran.
 
 ## Condition de défaite 
 
-### pour que Le Joueur a 3 vies et en perd 1 vies dès que;
-
-Le client arrive quand le joueur fait tomber une chope de bière
+Le Joueur a 3 vies et en perd 1 vies dès que le client arrive quand le joueur fait tomber une chope de bière
 
 <img width="620" height="228" alt="defeat" src="https://github.com/user-attachments/assets/aadb3236-dc4a-45d9-b431-882eb2c24ebd" />
 
-Si un client arrive jusqu’au barman
+Ou si un client arrive jusqu’au barman
 
 <img width="620" height="228" alt="defeat 3" src="https://github.com/user-attachments/assets/de8757d4-0a7a-4c0c-b2aa-7737868bb5f2" />
 
