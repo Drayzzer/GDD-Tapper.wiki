@@ -6,6 +6,7 @@
 
    1. [référence](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique#r%C3%A9f%C3%A9rences)
    1. [Univers Lore et scénario](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique#univers-lore-et-sc%C3%A9nario)
+   1. [Borne d'arcade](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique#borne-darcade)
 
 1. [Système](https://github.com/Drayzzer/GDD-Tapper/wiki/Syst%C3%A8me)
 
