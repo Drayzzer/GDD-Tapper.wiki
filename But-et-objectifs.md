@@ -4,7 +4,7 @@ Servir le plus de chope de bière aux clients jusqu'à qu'il n’y a plus de cli
 
 # Objectif du joueur 
 
-Aller le plus vite tout en ramassant les chopes vides et les pourboire 
+Aller le plus vite tout en ramassant les chopes vides et les pourboire tout en empêchant les clients d'atteindre la fin du comptoir
 
 <img width="300" height="300" alt="score 2" src="https://github.com/user-attachments/assets/0a85e81a-0696-42b7-8b83-c6d50b6aa1fb" />
 
@@ -19,7 +19,7 @@ Arrive quand le joueur enlève tous les clients de l’écran.
 
 ## Condition de défaite 
 
-Le Joueur a 3 vies et en perd 1 vies dès que le client arrive quand le joueur fait tomber une chope de bière
+Le Joueur a 3 vies et en perd 1 vies dès que le client arrive, dès que le joueur fait tomber une chope de bière
 
 <img width="620" height="228" alt="defeat" src="https://github.com/user-attachments/assets/aadb3236-dc4a-45d9-b431-882eb2c24ebd" />
 
