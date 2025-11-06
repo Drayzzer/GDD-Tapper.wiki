@@ -22,6 +22,8 @@ Semblable à un bar, avec repose-pieds en laiton et porte-gobelets. Ce design vi
 
 la borne d'arcade est pensé a pouvoir être utilisé par les droitiers comme pour les gauchers.
 
+Sur les joystick de la borne d'arcade il y a un _**retour de force**_ qui peut rend le jeu plus compliqué mais plus immersif. 
+
 Les instructions sont inscrit en bas de l'écran 
 
 <img width="600" height="400" alt="Borne arcade 2 jpg" src="https://github.com/user-attachments/assets/c6689f53-49ad-4980-9dce-993d1cb19b23" />
