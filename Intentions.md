@@ -1,4 +1,4 @@
-Tapper est basé sur le rythme, _**la réactivité **_ et la _**gestion sous pression**_ , à travers une idée simple : servir des bières à des clients qui s’impatientent.
+Tapper est basé sur le rythme, _**la réactivité**_ et la _**gestion sous pression**_ , à travers une idée simple : servir des bières à des clients qui s’impatientent.
 
 Le jeu cherche à recréer la tension et le rush d’un véritable service dans un bar, tout en la traduisant dans un cadre humoristique et accessible.
 
