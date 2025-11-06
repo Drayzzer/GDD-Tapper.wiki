@@ -14,4 +14,4 @@ chargé de servir des clients toujours assoiffés. Reconnu pour son gameplay uni
 
 * Support : Apple II, Atari 8-bit, Atari 5200, Atari 2600, ColecoVision, Commodore 64, MSX, ZX Spectrum, IBM PC et Amstrad CPC
 
-* Nombre de Joueurs : 1-2> 
+* Nombre de Joueurs : 1
