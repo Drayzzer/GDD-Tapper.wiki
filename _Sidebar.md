@@ -29,3 +29,4 @@
 1. [Level Design](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design)
 
    1. [Salon de cowboys](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#un-saloon-de-cow-boys)
+      1. [clients level 1](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#les-clients-du-niveau-1)
