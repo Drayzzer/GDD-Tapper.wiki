@@ -2,7 +2,7 @@
 
 [Intentions](https://github.com/Drayzzer/GDD-Tapper/wiki/Intentions)
 
-[Direction Artistique](https://github.com/Drayzzer/GDD-Tapper/wiki/Directive-Creative)
+[Direction Artistique](https://github.com/Drayzzer/GDD-Tapper/wiki/Direction-Artistique)
 
 [Mécaniques](https://github.com/Drayzzer/GDD-Tapper/wiki/M%C3%A9caniques)
 
