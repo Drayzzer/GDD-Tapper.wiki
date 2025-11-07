@@ -12,10 +12,10 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 
 ### Les clients du niveau 1.
 
-<img width="90" height="90" alt="client 6 lvl 1" src="https://github.com/user-attachments/assets/bd2f33b8-4c81-40c2-99a9-a6316177a370" /> 
-<img width="90" height="90" alt="client 7 lvl 1" src="https://github.com/user-attachments/assets/d62d7719-27dd-40a3-b2c1-fbbbc83d5000" /> 
-<img width="120" height="90" alt="client lvl 1" src="https://github.com/user-attachments/assets/c383d6ef-7137-41da-88ef-3199cb463645" /> 
-<img width="120" height="90" alt="client 2 lvl 1" src="https://github.com/user-attachments/assets/5360fc3e-de82-492c-a5f0-c901d7131c20" />
+<img width="100" height="90" alt="client 6 lvl 1" src="https://github.com/user-attachments/assets/bd2f33b8-4c81-40c2-99a9-a6316177a370" /> 
+<img width="100" height="90" alt="client 7 lvl 1" src="https://github.com/user-attachments/assets/d62d7719-27dd-40a3-b2c1-fbbbc83d5000" /> 
+<img width="100" height="90" alt="client lvl 1" src="https://github.com/user-attachments/assets/c383d6ef-7137-41da-88ef-3199cb463645" /> 
+<img width="100" height="90" alt="client 2 lvl 1" src="https://github.com/user-attachments/assets/5360fc3e-de82-492c-a5f0-c901d7131c20" />
 
 ## Une buvette sportive
 
@@ -23,10 +23,11 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 
 ### Les clients du niveau 2
 
-<img width="95" height="90" alt="client 11 lvl 2" src="https://github.com/user-attachments/assets/1b3fc3e5-7638-4b9b-bbd6-daacc813a508" /> 
-<img width="97" height="90" alt="client 8 lvl 2" src="https://github.com/user-attachments/assets/68578223-c8e3-4590-b805-b985ffc1e47d" /> 
-<img width="104" height="90" alt="client 9 lvl 2" src="https://github.com/user-attachments/assets/6e2fcbfe-6edb-4919-b9ad-159bf6e3ef47" /> 
-<img width="90" height="90" alt="client 10 lvl 2" src="https://github.com/user-attachments/assets/a1b9f38e-6997-4bcb-978f-b837f9aa479d" />
+<img width="100" height="90" alt="client 11 lvl 2" src="https://github.com/user-attachments/assets/1b3fc3e5-7638-4b9b-bbd6-daacc813a508" /> 
+<img width="100" height="90" alt="client 8 lvl 2" src="https://github.com/user-attachments/assets/68578223-c8e3-4590-b805-b985ffc1e47d" /> 
+<img width="100" height="90" alt="tapper lvl 2" src="https://github.com/user-attachments/assets/94fe055c-fc73-41a6-af4f-4023fbcfdd6b" />
+<img width="100" height="90" alt="client 9 lvl 2" src="https://github.com/user-attachments/assets/6e2fcbfe-6edb-4919-b9ad-159bf6e3ef47" /> 
+
 
 ## Un bar punk rock
 
@@ -34,10 +35,10 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 
 ### Les clients du niveau 3
 
-<img width="106" height="90" alt="client 19 lvl 3" src="https://github.com/user-attachments/assets/3f6512ca-66f2-4cde-9b80-4a2b8e642f8d" />
-<img width="85" height="90" alt="client 13 lvl 3" src="https://github.com/user-attachments/assets/5f6ca93a-69f7-4f05-b7f3-dc1740067ecb" /> 
-<img width="97" height="90" alt="client 14 lvl 3" src="https://github.com/user-attachments/assets/bd8c842d-bce5-44af-88c5-e54a6920be32" /> 
-<img width="95" height="90" alt="client 15 lvl 3" src="https://github.com/user-attachments/assets/16ff4b95-eb5f-47c0-848e-e58884aefdb6" />
+<img width="100" height="90" alt="client 19 lvl 3" src="https://github.com/user-attachments/assets/3f6512ca-66f2-4cde-9b80-4a2b8e642f8d" />
+<img width="100" height="90" alt="client 13 lvl 3" src="https://github.com/user-attachments/assets/5f6ca93a-69f7-4f05-b7f3-dc1740067ecb" /> 
+<img width="100" height="90" alt="client 14 lvl 3" src="https://github.com/user-attachments/assets/bd8c842d-bce5-44af-88c5-e54a6920be32" /> 
+<img width="100" height="90" alt="client 15 lvl 3" src="https://github.com/user-attachments/assets/16ff4b95-eb5f-47c0-848e-e58884aefdb6" />
 
 ## Un bar spatial
 
@@ -45,10 +46,10 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 
 ### Les clients du niveau 4
 
-<img width="90" height="90" alt="client 18 lvl 4" src="https://github.com/user-attachments/assets/5e297ffb-9d40-407d-9fcc-8e5c53d795ee" />
-<img width="90" height="90" alt="client 5 lvl 1" src="https://github.com/user-attachments/assets/703d6fa8-c76e-4004-8dc9-808f9267a36f" />
-<img width="90" height="90" alt="client 16 lvl 4" src="https://github.com/user-attachments/assets/94ff9908-2ccc-4db0-98fe-1e1269a9336f" />
-<img width="90" height="90" alt="client 17 lvl 4" src="https://github.com/user-attachments/assets/55aedd8c-0267-4370-84e6-a81bfa0e8139" />
+<img width="100" height="90" alt="client 18 lvl 4" src="https://github.com/user-attachments/assets/5e297ffb-9d40-407d-9fcc-8e5c53d795ee" />
+<img width="100" height="90" alt="client 5 lvl 1" src="https://github.com/user-attachments/assets/703d6fa8-c76e-4004-8dc9-808f9267a36f" />
+<img width="100" height="90" alt="client 16 lvl 4" src="https://github.com/user-attachments/assets/94ff9908-2ccc-4db0-98fe-1e1269a9336f" />
+<img width="100" height="90" alt="client 17 lvl 4" src="https://github.com/user-attachments/assets/55aedd8c-0267-4370-84e6-a81bfa0e8139" />
 
 # Mini-jeu
 
@@ -59,7 +60,7 @@ Le but du mini-jeu est de deviner quelle canette n’a pas été secouée par le
 
 ### Le PNJ du mini-jeu
 
-<img width="112" height="91" alt="client minigame" src="https://github.com/user-attachments/assets/a75d4f6d-91c8-46ad-aed5-897d169a38db" />
+<img width="100" height="90" alt="client minigame" src="https://github.com/user-attachments/assets/a75d4f6d-91c8-46ad-aed5-897d169a38db" />
 
 Si le joueur réussit le mini-jeu, il gagne 3 000 points dans le score, sinon il ne gagne aucun point.
 
