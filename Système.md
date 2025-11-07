@@ -35,3 +35,18 @@ Cette répétition volontaire, combinée à une montée progressive de la diffic
 Toutes les actions possibles reposent sur des déplacements horizontaux et verticaux, ainsi que sur l’action de tirer une chope en direction verticale.
 
 <img width="1058" height="225" alt="run item" src="https://github.com/user-attachments/assets/5728d0d2-1cd4-4c0f-a23a-cbae2fa4768e" />
+
+## Mécanique ennemies
+
+En envoyant une choppe a un client il reculera plus ou moins de manière aléatoire.
+En envoyant une choppe a un client il se peut qu'il laisse un pourboire, 
+
+Se pourboire aura pour effet de faire apparaître des Pom-Pom-Girls qui pourront distraire certains clients choisis aléatoirement qui s'arrêtent d'avancer et regarde la pom-pom-girls
+
+<img width="100" height="90" alt="distrait" src="https://github.com/user-attachments/assets/531aa50e-ca56-4188-a34b-1c8d7978f57e" />
+
+### Vitesse des ennemis 
+
+La vitesse des ennemis vont dépendre selon le comptoir ou ils apparaissent, les ennemis du comptoir le plus bas iront plus vite que ceux qui sont tout en haut et la vitesse est décroissante entre les comptoirs.
+
+Plus le joueur fais durer la vague, plus les ennemies iront de plus en plus vite 
