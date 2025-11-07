@@ -1,6 +1,6 @@
 # Environnements
 
-Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clients avec différentes variantes (changement de couleur de vêtements ou de couleur de peau) et chaque niveau a aussi des pompomgirls qui change.
+Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clients avec différentes variantes (changement de couleur de vêtements ou de couleur de peau).Chaque niveau a aussi des pompomgirls.
 
 ## Un saloon de cow-boys
 
