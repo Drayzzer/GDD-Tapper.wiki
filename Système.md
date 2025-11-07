@@ -18,7 +18,7 @@ Les clients progressent lentement, tandis que le joueur se déplace rapidement e
 Si le joueur avance le long du comptoir et qu’un client se trouve sur son chemin, il ne se passe rien.
 
 Si une chope n'est _**pas attrapée**_ , elle tombe du comptoir à l'autre bout, et le joueur _**perd une vie**_ .
-Si un client attrape la chope, il est repoussé vers le fond de l’écran.
+
 
 <img width="143" height="100" alt="fill pnj" src="https://github.com/user-attachments/assets/c2bf37ce-1f4d-413a-9c56-0b40fac644a7" />
 
@@ -38,8 +38,8 @@ Toutes les actions possibles reposent sur des déplacements horizontaux et verti
 
 ## Mécanique ennemies
 
-En envoyant une choppe a un client il reculera plus ou moins de manière aléatoire.
-En envoyant une choppe a un client il se peut qu'il laisse un pourboire, 
+Si un client attrape la chope, il est repoussé plus ou moins de manière aléatoire.
+Si un client attrape la chope, il y a une chance qui laisse un pourboire, 
 
 Se pourboire aura pour effet de faire apparaître des [Pom-Pom-Girls](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#pompomgirls-du-niveau-1) qui pourront distraire certains clients choisis aléatoirement qui s'arrêtent d'avancer et regarde la pom-pom-girls
 
