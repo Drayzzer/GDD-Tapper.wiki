@@ -41,7 +41,7 @@ Toutes les actions possibles reposent sur des déplacements horizontaux et verti
 Si un client attrape la chope, il est repoussé plus ou moins loin de manière aléatoire.
 Si un client attrape la chope, il y a une chance qui laisse un pourboire, 
 
-Le pourboire aura pour effet de faire apparaître des [Pom-Pom-Girls](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#pompomgirls-du-niveau-1) qui pourront distraire certains clients choisis aléatoirement qui s'arrêtent d'avancer et regarde la pom-pom-girls
+Le pourboire aura pour effet de faire apparaître des [Pom-Pom-Girls](https://github.com/Drayzzer/GDD-Tapper/wiki/Level-Design#pompomgirls-du-niveau-1) qui pourront distraire certains clients choisis aléatoirement qui s'arrêtent d'avancer et regarde les pom-pom-girls
 
 <img width="100" height="90" alt="distrait" src="https://github.com/user-attachments/assets/531aa50e-ca56-4188-a34b-1c8d7978f57e" />
 
