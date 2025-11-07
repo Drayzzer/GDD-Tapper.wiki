@@ -1,6 +1,6 @@
 # Environnements
 
-Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clients avec différentes variantes (changement de couleur de vêtements ou de couleur de peau).
+Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clients avec différentes variantes (changement de couleur de vêtements ou de couleur de peau) et chaque niveau a aussi des pompomgirls qui change.
 
 ## Un saloon de cow-boys
 
@@ -16,6 +16,13 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 <img width="100" height="90" alt="client 7 lvl 1" src="https://github.com/user-attachments/assets/d62d7719-27dd-40a3-b2c1-fbbbc83d5000" /> 
 <img width="100" height="90" alt="client lvl 1" src="https://github.com/user-attachments/assets/c383d6ef-7137-41da-88ef-3199cb463645" /> 
 <img width="100" height="90" alt="client 2 lvl 1" src="https://github.com/user-attachments/assets/5360fc3e-de82-492c-a5f0-c901d7131c20" />
+<img width="100" height="90" alt="tapper monde 1" src="https://github.com/user-attachments/assets/1b802832-4c9d-462e-b5eb-c233d4240b83" />
+<img width="100" height="90" alt="tapper monde 1 2" src="https://github.com/user-attachments/assets/2f5b57e9-fecf-4301-9503-575b480e612d" />
+
+### PomPomGirls du niveau 1
+
+<img width="200" height="90" alt="pompomgirl 1" src="https://github.com/user-attachments/assets/613ff338-5bdb-4178-8056-f8fc3e3ff8cf" />
+
 
 ## Une buvette sportive
 
@@ -28,6 +35,9 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 <img width="100" height="90" alt="tapper lvl 2" src="https://github.com/user-attachments/assets/94fe055c-fc73-41a6-af4f-4023fbcfdd6b" />
 <img width="100" height="90" alt="client 9 lvl 2" src="https://github.com/user-attachments/assets/6e2fcbfe-6edb-4919-b9ad-159bf6e3ef47" /> 
 
+### PomPomGirls du niveau 2
+
+<img width="200" height="90" alt="pompomgirl" src="https://github.com/user-attachments/assets/4141d98e-b249-4dd8-9648-01fc8d832099" />
 
 ## Un bar punk rock
 
@@ -40,6 +50,10 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 <img width="100" height="90" alt="client 14 lvl 3" src="https://github.com/user-attachments/assets/bd8c842d-bce5-44af-88c5-e54a6920be32" /> 
 <img width="100" height="90" alt="client 15 lvl 3" src="https://github.com/user-attachments/assets/16ff4b95-eb5f-47c0-848e-e58884aefdb6" />
 
+### PomPomGirls du niveau 3
+
+<img width="200" height="90" alt="pompomgirl 3" src="https://github.com/user-attachments/assets/66888a7d-b843-471f-899c-233d2ebbe0cf" />
+
 ## Un bar spatial
 
 <img width="300" height="300" alt="lvl 4" src="https://github.com/user-attachments/assets/76e7132d-0794-49a1-8565-3aeb07a1aefe" />
@@ -50,6 +64,10 @@ Tapper se compose de 4 niveaux, et chaque niveau est composé de 4 types de clie
 <img width="100" height="90" alt="client 5 lvl 1" src="https://github.com/user-attachments/assets/703d6fa8-c76e-4004-8dc9-808f9267a36f" />
 <img width="100" height="90" alt="client 16 lvl 4" src="https://github.com/user-attachments/assets/94ff9908-2ccc-4db0-98fe-1e1269a9336f" />
 <img width="100" height="90" alt="client 17 lvl 4" src="https://github.com/user-attachments/assets/55aedd8c-0267-4370-84e6-a81bfa0e8139" />
+
+### PomPomGirls du niveau 4
+
+<img width="200" height="90" alt="pompomgirl 4" src="https://github.com/user-attachments/assets/41f225f4-2c5d-4956-8f64-14688ce18d21" />
 
 # Mini-jeu
 
